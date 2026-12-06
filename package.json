@@ -1,0 +1,19 @@
+{
+  "name": "android-stockfish-chess",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "copy-engine": "node scripts/copy-engine.mjs",
+    "build": "npm run copy-engine && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "stockfish": "19.0.1"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}

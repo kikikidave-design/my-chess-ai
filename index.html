@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101820" />
+  <meta name="description" content="안드로이드에서도 즐기는 Stockfish 체스" />
+  <title>Stockfish 체스</title>
+</head>
+<body>
+  <div id="app">
+    <header><div><div class="eyebrow">ENGINE POWERED CHESS</div><h1>Stockfish 체스</h1></div><span id="engineBadge" class="badge">엔진 준비 중</span></header>
+    <main>
+      <section class="game">
+        <div class="opponent"><span class="avatar">♟</span><div><b>Stockfish</b><small id="engineStatus">엔진 연결 중…</small></div><span class="spacer"></span><b id="blackClock">AI</b></div>
+        <div id="board" class="board" aria-label="체스판"></div>
+        <div class="opponent self"><span class="avatar">♙</span><div><b>나 · 백</b><small id="turnStatus">내 차례</small></div><span class="spacer"></span><b>YOU</b></div>
+        <div class="controls">
+          <button id="newGame" class="primary">새 게임</button>
+          <button id="undo">한 수 무르기</button>
+          <label>AI 생각 시간
+            <select id="thinkTime"><option value="1000">빠름 · 1초</option><option value="2500" selected>보통 · 2.5초</option><option value="5000">강함 · 5초</option><option value="10000">최강 · 10초</option></select>
+          </label>
+        </div>
+        <div class="analysis"><div><span>평가</span><b id="evaluation">—</b></div><div><span>탐색 깊이</span><b id="depth">—</b></div></div>
+        <p id="message" class="message">백(나)부터 시작합니다. 기물을 눌러 이동할 칸을 선택하세요.</p>
+      </section>
+      <aside class="moves"><h2>기보</h2><ol id="moveList"><li class="empty">아직 수가 없습니다.</li></ol><p class="hint">기물을 선택한 뒤 목적 칸을 누르면 이동합니다. 프로모션은 자동으로 퀸으로 승격됩니다.</p></aside>
+    </main>
+    <footer>Stockfish 엔진 · 모바일 브라우저용 · 세로 화면 권장</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
